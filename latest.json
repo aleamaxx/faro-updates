@@ -1,0 +1,6 @@
+{
+  "version": "0.9.69",
+  "build": 92,
+  "notes": "First tester build with automatic updates.",
+  "apk": "https://raw.githubusercontent.com/aleamaxx/faro-updates/main/Faro-tester.apk?b=92"
+}
