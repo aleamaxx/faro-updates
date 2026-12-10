@@ -1,6 +1,6 @@
 {
-  "version": "0.9.69",
-  "build": 92,
-  "notes": "First tester build with automatic updates.",
-  "apk": "https://raw.githubusercontent.com/aleamaxx/faro-updates/main/Faro-tester.apk?b=92"
+  "version": "0.9.83",
+  "build": 106,
+  "notes": "New: Ask Faro (say the shuffle you want), A-Z / Random buttons, an A-Z letter bar for Songs, a stronger low-volume bass slider, and Report a problem / Suggest a feature in Settings.",
+  "apk": "https://raw.githubusercontent.com/aleamaxx/faro-updates/main/Faro-tester.apk?b=106"
 }
